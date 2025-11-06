@@ -1,0 +1,22 @@
+.container {
+    width: 50%;
+    margin: 50px auto;
+    text-align: center;
+}
+
+h2 {
+    color: #007bff;
+}
+
+p {
+    margin-bottom: 10px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    margin-bottom: 5px;
+}

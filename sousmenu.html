@@ -1,0 +1,64 @@
+<html>
+    <!DOCTYPE html>
+    <html>
+        <head>
+            <meta charset="UTF-8">
+            <title> Menu</title>
+            <link rel="stylesheet" type="text/css" href="bootstrap/css/bootstrap.css">
+            <link  href="css/bootstrap-theme.css" rel="stylesheet" >
+            <link  href="css/bootstrap.min.css" rel="stylesheet" >
+            <link  href="css/elegant-icons-style.css" rel="stylesheet" >
+            <link  href="css/style-responsive.css" rel="stylesheet" >
+            <link rel="stylesheet" type="text/css" href="Menu.css">
+<head>
+    <script>
+
+   
+    function showmenu(menu) {
+        if (menu.style.display == 'none') menu.style.display = 'block';
+        else menu.style.display = 'none';
+        }
+    </script>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="SOMAIR" id="sidebar" class="nav-collapse" >
+            <h2><i class="glyphicon glyphicon-menu-hamburger"></i>SOMAIR </h2>
+
+    <ul  class="sidebar-menu">
+       
+            <li><a onclick="javascript: showmenu(document.getElementById('agent'));" style="cursor: pointer;"><i class="glyphicon glyphicon-user"></i>Agents</a>
+            
+                <ul id="agent" style="display: none;">
+                <li><a href="Agents.php">Enregistrer</a></li>
+                <li><a href="afficher_agents.php">liste des agents</a></li>
+                </ul>
+                 <li><a onclick="javascript: showmenu(document.getElementById('Conges'));" style="cursor: pointer;"><i class="glyphicon glyphicon-pencil"></i>Conges</a>
+            <ul id="Conges" style="display: none;">
+                <li><a href="Conges.php">Demande conges</a></li>
+                <li><a href="afficher_conges.php">confirmation</a></li>
+                </ul>
+                <li><a onclick="javascript: showmenu(document.getElementById('Type-Permissions'));" style="cursor: pointer;"><i class="glyphicon glyphicon-pencil"></i>Type-Permissions</a>
+                    <ul id="Type-Permissions" style="display: none;">
+                        <li><a href="Type-Permissions.php">Demande permissions</a></li>
+                        <li><a href="afficher_Type-Permissions.php">confirmation</a></li>
+                        </ul>
+                        <li><a onclick="javascript: showmenu(document.getElementById('Parametres'));" style="cursor: pointer;"><i class="glyphicon glyphicon-pencil"></i>Parametres</a>
+            
+                            <ul id="Parametres" style="display: none;">
+                            <li><a href="service.php">ajout-service</a></li>
+                            <li><a href="categorie.php">ajout-categorie</a></li>
+                            <li><a href="departement.php">ajout-departement</a></li>
+                       
+                            </ul>
+                    </li>
+                    <br><a href="Deconnexion.php"><input class="btn btn-default" type="submit" value="Se deconnecter"></a></br>
+        </ul>
+</div>
+        <div class="main_content">
+            
+         <div class="header"><marquee>Bienvenue sur l'application de gestion du personnel</marquee></div>
+                            <div class="info">
+                                
+</body>
+</html>

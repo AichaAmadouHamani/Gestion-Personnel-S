@@ -1,0 +1,61 @@
+body{
+    background: beige;
+}
+.wrapper{
+    display: flex;
+    position: relative;
+}
+.wrapper .SOMAIR{
+    position: fixed;
+    width: 200px;
+    height: 100%;
+    background: rgb(126, 150, 177);
+    padding: 15px;
+}
+.wrapper .SOMAIR h2{
+    color: #fff;
+    text-transform: capitalize;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.wrapper .SOMAIR ul li{
+    padding: 15px;
+    border-bottom: 1px solid rgba(0,0,0,0.05 );
+    border-top: 1px solid rgba(225,225,225,225,0.05);
+}
+.wrapper .SOMAIR ul li a{
+    color: #fff;
+    display: block;
+}
+.wrapper .SOMAIR ul li a.glyphicon{
+    width: 30px;
+}
+.wrapper .SOMAIR ul li:hover a{
+    color: #fff;
+
+}
+.wrapper .main_content{
+    width: 100%;
+    margin-left: 200px;
+
+}
+.wrapper .main_content .header{
+    padding: 20px;
+    background: rgb(126, 150, 177);
+    color: #fff;
+    border-bottom: 1px solid #e0e4e8;
+    text-align: center;
+    font-size: xx-large;
+}
+.wrapper .main_content  .info{
+margin: 20px;
+color: black;
+line-height:30px ;
+}
+.wrapper .main_content .info img{
+    margin-top: 0px;
+    margin-left: 10px;
+    margin-right: 2px;
+}
+
+    
